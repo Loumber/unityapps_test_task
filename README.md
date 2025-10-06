@@ -44,4 +44,4 @@ Future<String> generate(String prompt)
 ---
 ## Принципы работы
 
-[![![Watch the demo](demo.gif)](https://github.com/yourusername/prompt_generator/assets/<asset-id>)
+[![![Watch the demo](demo.gif)]([https://github.com/yourusername/prompt_generator/assets/<asset-id>](https://github.com/Loumber/unityapps_test_task/blob/master/assets/demo.gif))
